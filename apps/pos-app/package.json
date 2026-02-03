@@ -1,0 +1,13 @@
+{
+  "name": "@jfs/pos-app",
+  "version": "1.0.0",
+  "description": "POS Application for JFS Online Staff",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "scripts": {
+    "start": "echo \"Starting POS App...\" && exit 0",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  }
+}
